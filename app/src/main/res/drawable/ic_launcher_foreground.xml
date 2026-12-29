@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Smart Building Outline -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,28 C35,26.89 35.89,26 37,26 H71 C72.11,26 73,26.89 73,28 V76 H35 V28 Z" />
+
+    <!-- Left Building Wing for Depth -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M24,42 C24,41.1 24.7,40.4 25.5,40.4 H35 V76 H24 V42 Z" />
+
+    <!-- Right Building Wing for Depth -->
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M73,42 H82.5 C83.3,42 84,42.7 84,43.6 V76 H73 V42 Z" />
+
+    <!-- Gate / Door Arch in center bottom of the smart building -->
+    <path
+        android:fillColor="#1E3A8A"
+        android:pathData="M48,76 V64 C48,60.68 50.68,58 54,58 C57.32,58 60,60.68 60,64 V76 H48 Z" />
+
+    <!-- Windows (Grid) -->
+    <!-- Row 1 -->
+    <path android:fillColor="#1E293B" android:pathData="M40,32 H46 V38 H40 Z M51,32 H57 V38 H51 Z M62,32 H68 V38 H62 Z" />
+    <!-- Row 2 -->
+    <path android:fillColor="#1E293B" android:pathData="M40,44 H46 V50 H40 Z M51,44 H57 V50 H51 Z M62,44 H68 V50 H62 Z" />
+    <!-- Row 3 -->
+    <path android:fillColor="#1E293B" android:pathData="M40,56 H46 V62 H40 Z M62,56 H68 V62 H62 Z" />
+
+    <!-- Radio Pulse / Signal Rings over the Building (Wi-Fi smart signal) -->
+    <path
+        android:strokeColor="#60A5FA"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M42,16 C49.2,11.8 58.8,11.8 66,16" />
+    <path
+        android:strokeColor="#3B82F6"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M47,21 C51.4,18.4 56.6,18.4 61,21" />
+
+    <!-- Gate/Fence accent lines on bottom -->
+    <path
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M16,76 H92" />
+</vector>
